@@ -1,2 +1,2 @@
 # Python-Learning
-今天开始学习Pthon
+今天开始学习Python
